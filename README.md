@@ -1,10 +1,10 @@
-Black Friday Sales Analysis
+# Black Friday Sales Analysis
 
-Project Overview
+## Project Overview
 
 This project analyzes Black Friday sales data to understand customer purchasing behavior based on age, gender, city category, and marital status.
 
-Tools Used
+## Tools &  Technologies
 
 - Python
 - Pandas
@@ -28,7 +28,7 @@ Key Insights
 
 Files
 
-- "black_friday_sales_analysis.ipynb"
+- 'black_friday_sales_analysis.ipynb'
 - "README.md"
 
 Conclusion
